@@ -1,0 +1,14 @@
+{
+  "name": "house-pictures",
+  "private": true,
+  "type": "module",
+  "scripts": { "all": "sh all.sh" },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.66.1",
+    "react": "19.3.1",
+    "three": "0.170.0",
+    "three-gpu-pathtracer": "0.0.23",
+    "three-mesh-bvh": "0.7.8"
+  }
+}

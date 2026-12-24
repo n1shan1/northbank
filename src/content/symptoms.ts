@@ -1,0 +1,11 @@
+/** What people notice, in their words, and what we would say on the phone. */
+export type Symptom = { id: string; says: string; likely: string; check: string; urgent: boolean; service: string; cost: string; image: string };
+
+export const symptoms: Symptom[] = [
+  { id: "no-heat", says: "There’s no heat", likely: "Often it’s the igniter, a blocked filter or a switch that got turned off.", check: "Check the thermostat, the breaker and the switch near the furnace. If you smell gas, leave the house and call the gas company.", urgent: true, service: "heating-repair", cost: "$129, taken off the repair", image: "furnace" },
+  { id: "cold-room", says: "One room is always cold", likely: "Air leaves the duct on the way, or wind gets in around the window.", check: "Hold a strip of tissue in front of the register with the fan on. If it hardly moves, the air isn’t reaching the room.", urgent: false, service: "ducts-and-attics", cost: "$180 for a leak test", image: "kitchen" },
+  { id: "no-cool", says: "The air isn’t cool", likely: "The coil has iced up, or the outdoor unit can’t breathe.", check: "Switch cooling off and the fan on for two hours. Change the filter and clear the leaves around the unit.", urgent: false, service: "cooling", cost: "$129, taken off the repair", image: "heat-pump" },
+  { id: "noise", says: "It makes a new noise", likely: "Squealing is often a belt or a bearing. A bang at the start can mean a dirty burner.", check: "Note when it happens: at the start, while it runs, or at the end. A bang each time it lights is a reason to switch it off.", urgent: false, service: "heating-repair", cost: "$129, taken off the repair", image: "snowed-in" },
+  { id: "bills", says: "The bills keep climbing", likely: "A leaky house or a tired machine. A test shows which.", check: "Compare the units you used with the same month last year, not the dollars. Prices change too.", urgent: false, service: "ducts-and-attics", cost: "$180 for a leak test", image: "attic" },
+  { id: "old", says: "It’s old, and I want a plan", likely: "You have time. That is the cheapest moment to choose.", check: "Find the label on the furnace and take a photo. The model number tells us its age and size.", urgent: false, service: "heat-pumps", cost: "Free home survey", image: "thermostat" },
+];
