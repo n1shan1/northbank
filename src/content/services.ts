@@ -85,7 +85,7 @@ It doesn’t get used up. Low means there is a leak, so we find the leak first. 
     price: "$180 for a leak test of the whole house, with the numbers on paper.",
     order: 3,
     locations: ["weir-hill", "tamarack-flats"],
-    body: `Before you buy a bigger furnace, find out where the heat goes. We put a fan in the front door, lower the pressure in the house, and follow the draughts to where they come from.
+    body: `Before you buy a bigger furnace, find out where the heat goes. We put a fan in the front door, lower the pressure in the house, and follow the drafts to where they come from.
 
 ## What we usually find
 
@@ -98,7 +98,7 @@ It doesn’t get used up. Low means there is a leak, so we find the leak first. 
 We seal first and insulate second. Insulation slows heat, but it doesn’t stop moving air. After the work we run the same test again, so you can compare the two numbers.`,
     questions: [
       { question: "How long does the test take?", answer: "About two hours. You can stay at home, and nothing is damaged." },
-      { question: "Do you clean ducts?", answer: "Only when there is a reason, such as mould, mice or building dust. Sealing them helps most houses more." },
+      { question: "Do you clean ducts?", answer: "Only when there is a reason, such as mold, mice or building dust. Sealing them helps most houses more." },
     ],
   },
   {

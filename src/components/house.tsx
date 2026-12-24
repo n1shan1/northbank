@@ -95,7 +95,7 @@ export function House({ base = "" }: { base?: string }) {
   const mode = modeAt(picked), share = (picked - COLDEST) / (HOTTEST - COLDEST);
   return (
     <section ref={year} className="year" aria-label="One year in the house">
-      <div ref={stage} className="stage" role="img" aria-label="A model of a two-storey house, cut open at the front. Streaks of air move from the furnace in the basement, through red ducts into the rooms, and back through blue ducts.">
+      <div ref={stage} className="stage" role="img" aria-label="A model of a two-story house, cut open at the front. Streaks of air move from the furnace in the basement, through red ducts into the rooms, and back through blue ducts.">
         <div ref={cam} className="cam">
           {SEASONS.filter((s) => s === "winter" || rest).map((season) => (
             <Image key={season} data-season={season} src={`/images/${season}.webp`} alt="" fill sizes="(max-width: 860px) 112vw, 64vw" preload={season === "winter"} fetchPriority={season === "winter" ? "high" : "low"} loading="eager" style={{ opacity: season === "winter" ? 1 : 0 }} onLoad={place} />

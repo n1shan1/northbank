@@ -1,6 +1,6 @@
 import type { Season } from "./year";
 
-/** Every picture an editor can choose. The season sets the colour of the page behind it, so the picture has no edge. */
+/** Every picture an editor can choose. The season sets the color of the page behind it, so the picture has no edge. */
 export type Picture = { alt: string; season: Season; width: number; height: number };
 
 const wide = { width: 1500, height: 1072 }, tall = { width: 960, height: 1200 };
@@ -20,6 +20,6 @@ export const PICTURES: Record<string, Picture> = {
   "person-sam": { ...tall, season: "spring", alt: "A scale figure in a green shirt behind a desk with a red telephone" },
 };
 
-/** The colour of the page in each season. globals.css has the same four. */
+/** The color of the page in each season. globals.css has the same four. */
 export const GROUNDS: Record<Season, [number, number, number]> = { winter: [207, 221, 232], spring: [223, 230, 207], summer: [240, 217, 160], autumn: [238, 212, 176] };
 export const seasonOf = (picture: string): Season => PICTURES[picture]?.season ?? "winter";

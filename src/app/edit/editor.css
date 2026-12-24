@@ -1,4 +1,4 @@
-/* The editor is a tool, so it stays quiet: paper, ink, and one colour for the thing that puts words on the site. */
+/* The editor is a tool, so it stays quiet: paper, ink, and one color for the thing that puts words on the site. */
 .ed { height: 100svh; display: grid; grid-template: auto minmax(0, 1fr) / minmax(23rem, 31rem) minmax(0, 1fr); background: var(--paper); font-size: 1rem; }
 .ed-wait { padding: 4rem var(--gutter); }
 .ed-head { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.4rem; padding: 0.4rem 1.4rem; background: var(--ink); color: #fff; }

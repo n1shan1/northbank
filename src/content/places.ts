@@ -30,7 +30,7 @@ export const places: Place[] = [
   {
     slug: "tamarack-flats",
     name: "Tamarack Flats",
-    summary: "Single-storey houses on damp ground, with the ducts under the floor.",
+    summary: "Single-story houses on damp ground, with the ducts under the floor.",
     minutes: 20,
     introduction: "The Flats were hay meadows until the 1950s. The houses are long, low and quick to heat, and they stand on crawlspaces a couple of feet high. In spring the ground is wet, and so is the air under your floor.",
     houses: [

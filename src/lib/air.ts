@@ -20,7 +20,7 @@ function along(points: Point[], share: number, lens: Lens): Point {
 }
 
 /** Air leaves the furnace with its heat, gives it to the room, and goes back without it. In summer it is the other way round. */
-function colour(share: number, lane: Lane, heat: number): RGB {
+function color(share: number, lane: Lane, heat: number): RGB {
   const room = smooth(lane.enter + 0.04, lane.enter + 0.2, share), home = smooth(lane.leave - 0.04, lane.leave + 0.04, share);
   const [out, tired, back] = heat > 0 ? [HOT, AMBER, COLD] : [COLD, PALE, HOT];
   return mix(CALM, mix(mix(out, tired, room), back, home), Math.min(1, Math.abs(heat) * 1.4));
@@ -49,7 +49,7 @@ export function drawAir(g: CanvasRenderingContext2D, seconds: number, heat: numb
       for (let j = 0; j < count; j++) {
         // On the first breath the air sets out from the furnace and fills the house.
         const share = (seconds * pace + j / count + lane.long * 0.37) % 1, ends = smooth(0, 0.03, share) * (1 - smooth(0.95, 1, share)), begun = smooth(share, share + 0.12, front * 1.12);
-        streak(g, lane.at, share, TAIL / lane.long, colour(share, lane, heat), width, 0.92 * power * ends * begun, lens);
+        streak(g, lane.at, share, TAIL / lane.long, color(share, lane, heat), width, 0.92 * power * ends * begun, lens);
       }
     }
     // The heat pump's own circle: the thin pipes carry heat in, or out, and the fan blows what is left into the garden.

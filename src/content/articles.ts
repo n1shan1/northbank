@@ -24,7 +24,7 @@ If you don’t, start here. Every winter, some of our calls end with something o
 ## While you wait
 
 - Close the doors to the rooms you don’t need, and stay in one.
-- Open the cabinet doors under the sinks, and let the taps on outside walls drip. Moving water is slower to freeze.
+- Open the cabinet doors under the sinks, and let the faucets on outside walls drip. Moving water is slower to freeze.
 - Never heat the house with an oven, a grill or a camping stove. They can fill it with carbon monoxide, which you can’t see or smell.`,
   },
   {

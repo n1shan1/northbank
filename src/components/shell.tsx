@@ -25,7 +25,7 @@ export function Shell({ base = "", children }: { base?: string; children: React.
           <p className="foot-name">{NAME}</p>
           <p>12 Front Street, Orrin Landing<br />A person answers day and night: <a href={PHONE.href}>{PHONE.text}</a></p>
           <nav aria-label="Footer"><ul>{[...PAGES, ["/book", "Book a visit"], ["/privacy", "Privacy"]].map(([href, text]) => <li key={href}><Link href={base + href}>{text}</Link></li>)}</ul></nav>
-          <p className="concept"><strong>Concept project.</strong> Northbank, its people, its towns and its prices are invented, and the phone number isn’t real. The house was modelled and rendered for this site. Try <a href="/edit" target="_top">the editor behind these pages</a>. Website by <a href={MAKER.href}>{MAKER.name}</a>.</p>
+          <p className="concept"><strong>Concept project.</strong> Northbank, its people, its towns and its prices are invented, and the phone number isn’t real. The house was modeled and rendered for this site. Try <a href="/edit" target="_top">the editor behind these pages</a>. Website by <a href={MAKER.href}>{MAKER.name}</a>.</p>
         </div>
       </footer>
     </>

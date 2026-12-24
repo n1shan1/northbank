@@ -14,7 +14,7 @@ function ServiceForm({ entry: it, content, findings, set }: Props<Service>) {
   return <>
     <Text {...f} field="summary" label="Summary" hint="One or two sentences, from the customer’s side" rows={2} limit={155} value={it.summary} onChange={(summary) => set({ summary })} />
     <Line {...f} field="price" label="Price to get started" hint="Such as “$129 to come out and find the fault.”" value={it.price} onChange={(price) => set({ price })} />
-    <PictureChoice {...f} field="image" label="Picture" hint="It also sets the colour of the page" value={it.image} onChange={(image) => set({ image })} />
+    <PictureChoice {...f} field="image" label="Picture" hint="It also sets the color of the page" value={it.image} onChange={(image) => set({ image })} />
     <Text {...f} field="body" label="Text" rows={12} tools value={it.body} onChange={(body) => set({ body })} />
     <Pairs {...f} field="questions" label="Common questions" keys={["question", "answer"]} names={["Question", "Answer"]} add="Add a question" value={it.questions} onChange={(questions) => set({ questions })} />
     <Ticks {...f} field="locations" label="Where we do this" hint="The service also appears on these area pages" options={towns(content)} empty="There are no areas yet." value={it.locations} onChange={(locations) => set({ locations })} />
@@ -35,7 +35,7 @@ function ArticleForm({ entry: it, content, findings, set }: Props<Article>) {
   const f = { findings };
   return <>
     <Text {...f} field="summary" label="Summary" hint="What the reader learns" rows={2} limit={155} value={it.summary} onChange={(summary) => set({ summary })} />
-    <PictureChoice {...f} field="cover" label="Picture" hint="It also sets the colour of the page" value={it.cover} onChange={(cover) => set({ cover })} />
+    <PictureChoice {...f} field="cover" label="Picture" hint="It also sets the color of the page" value={it.cover} onChange={(cover) => set({ cover })} />
     <Text {...f} field="body" label="Text" rows={14} tools value={it.body} onChange={(body) => set({ body })} />
     <Choice {...f} field="author" label="Written by" none="Choose a person" options={content.team.map((p) => [p.slug, p.name])} value={it.author} onChange={(author) => set({ author })} />
     <Choice {...f} field="service" label="Service at the end" hint="The article also appears on that page" none="None" options={works(content)} value={it.service} onChange={(service) => set({ service })} />

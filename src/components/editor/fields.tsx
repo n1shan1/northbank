@@ -7,7 +7,7 @@ import type { Finding } from "@/lib/checks";
 
 type Common = { label: string; hint?: string; field: string; findings: Finding[] };
 
-/** What the checks say about one field. A stop comes with a word, not only a colour. */
+/** What the checks say about one field. A stop comes with a word, not only a color. */
 export function Notes({ id, field, findings }: { id?: string; field: string; findings: Finding[] }) {
   const mine = findings.filter((f) => f.field === field);
   return <div id={id} className="notes">{mine.map((f) => <p key={f.text} data-level={f.level}><strong>{f.level === "stop" ? "Needed:" : "Look:"}</strong> {f.text}</p>)}</div>;

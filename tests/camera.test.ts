@@ -47,7 +47,7 @@ describe("the weather", () => {
     for (let t = -20; t <= 100; t++) expect(["cooling", "resting", "heating"][Math.sign(heatAt(t)) + 1]).toBe(modeAt(t));
   });
   test("one season is always solid", () => { for (let t = -20; t <= 100; t++) expect(Math.max(...Object.values(seasonsAt(t)))).toBeGreaterThan(0.85); });
-  test("the page has the colour of the season", () => {
+  test("the page has the color of the season", () => {
     expect(shoot(0, -11, FRAMES[0]).ground).toEqual(GROUNDS.winter);
     expect(shoot(0, 54, FRAMES[0]).ground).toEqual(GROUNDS.spring);
     expect(shoot(0, 94, FRAMES[0]).ground).toEqual(GROUNDS.summer);

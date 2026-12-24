@@ -13,7 +13,7 @@ import { Symptoms } from "./symptoms";
 /** Every template takes the whole content, so the public site and the editor's preview can't drift apart. */
 type View = { content: Content; base?: string };
 
-/** One coloured row for each service. The colour is the season of its picture. */
+/** One colored row for each service. The color is the season of its picture. */
 function Bands({ content, base = "", level: Name = "h3" }: View & { level?: "h2" | "h3" }) {
   if (!content.services.length) return <p className="empty">No services yet. Call us, and we’ll tell you what we can do.</p>;
   return (

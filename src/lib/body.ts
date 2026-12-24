@@ -1,6 +1,6 @@
 /**
  * The only formatting an editor has: a blank line starts a paragraph, "## " a heading, "- " a list.
- * There is nothing else to choose, so a page can’t end up with its own fonts and colours.
+ * There is nothing else to choose, so a page can’t end up with its own fonts and colors.
  */
 export type Block = { kind: "heading" | "text"; text: string } | { kind: "list"; items: string[] };
 

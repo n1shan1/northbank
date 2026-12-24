@@ -18,7 +18,7 @@ export default function Guide() {
             <li>Open the editor and choose <strong>Articles</strong>. Then choose <strong>Add an article</strong>.</li>
             <li>Write the title. The address below it fills in by itself, so leave it alone.</li>
             <li>Write the summary. Lists and search results show it, so say what the reader learns.</li>
-            <li>Choose a picture. It also sets the colour of the page.</li>
+            <li>Choose a picture. It also sets the color of the page.</li>
             <li>Write the text. An empty line starts a new paragraph. The buttons <strong>Heading</strong> and <strong>List</strong> do the rest.</li>
             <li>Choose who wrote it, and which service it belongs to.</li>
             <li>Look at the preview on the right, in both sizes. Then choose <strong>Publish</strong>.</li>
@@ -41,7 +41,7 @@ export default function Guide() {
             <li>You took something down by accident: choose <strong>Undo</strong> at the top, before you do anything else.</li>
           </ul>
           <h2>What you can’t change here</h2>
-          <p>Fonts, colours, sizes and the order of the parts on a page. That is on purpose. Whatever you write, the page still fits together, on a phone as well.</p>
+          <p>Fonts, colors, sizes and the order of the parts on a page. That is on purpose. Whatever you write, the page still fits together, on a phone as well.</p>
           <h2>In this demonstration</h2>
           <p>Northbank is a concept project. The editor saves only in your own browser, and the public pages stay as they are. For a real client, the same screens would save to a database behind a login.</p>
         </div></div>

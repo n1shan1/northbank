@@ -33,10 +33,10 @@ test("the weather changes the headline, the page, the season and the air", async
 test("scrolling takes the house through the year and back to winter", async ({ page }) => {
   await page.goto("/");
   await expect(page.locator('[data-season="autumn"]')).toBeAttached();
-  const colours = ["rgb(207, 221, 232)", "rgb(207, 221, 232)", "rgb(223, 230, 207)", "rgb(240, 217, 160)", "rgb(238, 212, 176)", "rgb(207, 221, 232)"];
-  for (const [n, colour] of colours.entries()) {
+  const colors = ["rgb(207, 221, 232)", "rgb(207, 221, 232)", "rgb(223, 230, 207)", "rgb(240, 217, 160)", "rgb(238, 212, 176)", "rgb(207, 221, 232)"];
+  for (const [n, color] of colors.entries()) {
     await toStep(page, n);
-    await expect.poll(() => ground(page)).toBe(colour);
+    await expect.poll(() => ground(page)).toBe(color);
     if (n > 0 && n < 5) {
       const part = page.locator(`[data-detail="${n - 1}"]`);
       await expect(part).toHaveCSS("opacity", "1");
