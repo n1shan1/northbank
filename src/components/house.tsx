@@ -86,7 +86,8 @@ export function House({ base = "" }: { base?: string }) {
       if (shot.current) drawAir(g, still.matches ? 9 : (time - begun) / 1000, shot.current.heat, shot.current.lens);
       frame = seen ? (still.matches ? window.setTimeout(() => requestAnimationFrame(draw), 250) : requestAnimationFrame(draw)) : 0;
     };
-    const watch = new IntersectionObserver(([entry]) => { const was = seen; seen = entry.isIntersecting; if (seen && !was && !frame) frame = requestAnimationFrame(draw); });
+    // A busy browser reports several changes at once, and only the last one is true now.
+    const watch = new IntersectionObserver((changes) => { const was = seen; seen = changes.at(-1)!.isIntersecting; if (seen && !was && !frame) frame = requestAnimationFrame(draw); });
     watch.observe(el);
     frame = requestAnimationFrame(draw);
     return () => { seen = false; cancelAnimationFrame(frame); clearTimeout(frame); watch.disconnect(); };
